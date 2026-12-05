@@ -1,5 +1,9 @@
 # The Meridian Survey
 
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/zero-two-1836/space-exploration-game-20261204-v2/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/zero-two-1836/space-exploration-game-20261204-v2/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 A complete space exploration game that runs in a desktop browser from its
 own static files — no build step, no network requests, no library.
 
